@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-denmark-party-support",
+  "version": "0.1.0",
+  "description": "Danish public party support (partistøtte): what each party that took part in a Folketing election is entitled to and was paid by the state each year, as the Ministry of Economic Affairs and the Interior publishes it.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-denmark-party-support": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "denmark-party-support"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-denmark-party-support.git"
+  },
+  "mcpName": "io.github.pipeworx-io/denmark-party-support",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "denmark-party-support",
+    "gatewaySlug": "denmark-party-support",
+    "sourceHash": "v1-c6a23f6e6c71799035010964ba4fe85e26b32e8d2ed26fa684aeba3356484315",
+    "sourceCommit": "a8129f688e69ef6d95a8b901ff55f05548d196ea"
+  }
+}

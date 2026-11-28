@@ -1,0 +1,44 @@
+[
+  {
+    "name": "dk_party_support",
+    "description": "Danish state party support (partistøtte) for one year: for every party that took part in a Folketing election, its vote count, the per-vote rate, the amount it is entitled to, and what was paid and when. Covers Denmark, the Faroe Islands and Greenland. Defaults to the newest year; filter by party or region. Returns found false with the parties or years that exist when nothing matches. Organisations only, no donors. Source: Økonomi- og Indenrigsministeriet, party support overview.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "year": {
+          "type": "number",
+          "description": "Payment year, e.g. 2025. Default: the newest published"
+        },
+        "party": {
+          "type": "string",
+          "description": "Party name or part of it, e.g. \"Venstre\", \"Enhedslisten\""
+        },
+        "region": {
+          "type": "string",
+          "enum": [
+            "Denmark",
+            "Faroe Islands",
+            "Greenland"
+          ],
+          "description": "Limit to one region"
+        }
+      }
+    }
+  },
+  {
+    "name": "dk_party_support_history",
+    "description": "One Danish party's state party support across every published year: votes, per-vote rate, entitlement and amount paid per year, with the total paid. Matches by name or part of it, so a short name can match more than one party (reported in matched_party_names). Returns found false when no year lists the party. Source: Økonomi- og Indenrigsministeriet, party support overview.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "party": {
+          "type": "string",
+          "description": "Party name or part of it, e.g. \"Socialdemokratiet\", \"Alternativet\""
+        }
+      },
+      "required": [
+        "party"
+      ]
+    }
+  }
+]
